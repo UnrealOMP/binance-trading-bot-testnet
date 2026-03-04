@@ -143,6 +143,12 @@ Example log entry:
 
 ## Assumptions
 
+Due to regional access restrictions on the Binance Futures Testnet platform, the Futures test environment was not accessible from the current network.
+
+As a result, the implementation uses the Binance Spot Testnet (https://testnet.binance.vision) for demonstrating order placement functionality.
+
+The trading logic, CLI interface, validation, logging, and API interaction remain identical to what would be used with the Futures Testnet endpoints.
+
 - The bot is designed for Binance Testnet usage.
 - Spot Testnet keys were used due to regional restrictions on Futures Testnet access.
 - LIMIT orders may remain in "NEW" status if the market price does not reach the specified limit price.
